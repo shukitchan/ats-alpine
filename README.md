@@ -1,4 +1,4 @@
-Docker Image for Apache Traffic Server (ATS) 9.2.16 on alpine 3.23.8
+Docker Image for Apache Traffic Server (ATS) 9.2.17 on alpine 3.23.8
 ====
  - https://trafficserver.apache.org/
  - https://www.alpinelinux.org/
